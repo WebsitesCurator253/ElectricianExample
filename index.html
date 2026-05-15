@@ -1,0 +1,1227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Cascade Electric – Licensed electricians serving Pierce County and King County, WA. EV charger installation, panel upgrades, rewiring & more. Call 253-000-0000 for a free quote.">
+<meta name="keywords" content="electrician Pierce County, electrician King County, EV charger installation Tacoma, panel upgrade Seattle, home rewiring Washington, Level 2 EV charger install">
+<meta name="geo.region" content="US-WA">
+<meta name="geo.placename" content="Tacoma, Washington">
+<title>Cascade Electric | Licensed Electricians – Pierce & King County, WA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --black:     #0a0e17;
+    --navy:      #0d1b35;
+    --blue:      #1a4b8c;
+    --blue-mid:  #1e5fad;
+    --electric:  #00b4ff;
+    --electric2: #38d9ff;
+    --yellow:    #f0c100;
+    --slate:     #1c2a42;
+    --slate2:    #243350;
+    --light:     #eaf3fb;
+    --mid:       #d0e4f4;
+    --text:      #1a1a2e;
+    --text-light:#546e8a;
+    --white:     #ffffff;
+    --border:    #c5d9ee;
+    --ev-green:  #00c896;
+    --shadow:    0 4px 20px rgba(0,100,200,0.13);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Lato', sans-serif;
+    color: var(--text);
+    background: var(--white);
+    font-size: 16px;
+    line-height: 1.65;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Barlow Condensed', sans-serif;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+  }
+
+  a { color: var(--blue); text-decoration: none; }
+
+  /* ── LIGHTNING BG PATTERN ── */
+  .bolt-bg {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cpath d='M44 4L22 44h16L28 76l34-44H46L58 4z' fill='%2300b4ff' fill-opacity='0.05'/%3E%3C/svg%3E");
+  }
+
+  /* ── TOP BAR ── */
+  .top-bar {
+    background: var(--black);
+    color: #7a9ec4;
+    font-size: 13.5px;
+    padding: 8px 0;
+    border-bottom: 1px solid #1a2f50;
+  }
+  .top-bar .inner {
+    max-width: 1140px; margin: 0 auto; padding: 0 20px;
+    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px;
+  }
+  .top-bar a { color: #7a9ec4; }
+  .top-bar .phone-link { color: var(--electric) !important; font-weight: 700; font-size: 15px; }
+  .top-badge {
+    background: var(--ev-green);
+    color: var(--black);
+    font-weight: 700;
+    font-size: 11px;
+    padding: 3px 9px;
+    border-radius: 20px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+  }
+
+  /* ── HEADER ── */
+  header {
+    background: var(--navy);
+    position: sticky; top: 0; z-index: 100;
+    border-bottom: 3px solid var(--electric);
+    box-shadow: 0 4px 24px rgba(0,0,0,0.4);
+  }
+  .header-inner {
+    max-width: 1140px; margin: 0 auto; padding: 14px 20px;
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  }
+  .logo { display: flex; align-items: center; gap: 14px; }
+  .logo-mark {
+    width: 50px; height: 50px;
+    background: var(--electric);
+    clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
+  .logo-mark svg { width: 26px; height: 26px; fill: var(--navy); }
+  .logo-text strong {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 24px; font-weight: 900;
+    color: var(--white);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    display: block;
+    line-height: 1;
+  }
+  .logo-text span { font-size: 12px; color: #6b90b8; letter-spacing: 0.5px; }
+
+  nav { display: flex; align-items: center; gap: 2px; }
+  nav a {
+    padding: 9px 15px; border-radius: 4px;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 16px; font-weight: 700; letter-spacing: 0.5px;
+    text-transform: uppercase; color: #a8c4e0;
+    transition: color 0.2s, background 0.2s;
+    white-space: nowrap;
+  }
+  nav a:hover { color: var(--white); background: rgba(255,255,255,0.07); }
+  nav .ev-link { color: var(--ev-green) !important; }
+  nav .ev-link:hover { background: rgba(0,200,150,0.1) !important; }
+  .nav-cta {
+    background: var(--electric) !important;
+    color: var(--navy) !important;
+    font-weight: 900 !important;
+    border-radius: 4px;
+    margin-left: 6px;
+  }
+  .nav-cta:hover { background: var(--electric2) !important; }
+
+  .hamburger {
+    display: none; flex-direction: column; gap: 5px;
+    cursor: pointer; padding: 6px; border: none; background: none;
+  }
+  .hamburger span { display: block; width: 26px; height: 3px; background: var(--electric); border-radius: 2px; }
+
+  /* ── HERO ── */
+  .hero {
+    background: linear-gradient(135deg, var(--black) 0%, var(--navy) 50%, #0d2a55 100%);
+    color: var(--white); position: relative; overflow: hidden;
+    padding: 0;
+  }
+  /* animated circuit lines */
+  .hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 59px,
+      rgba(0,180,255,0.05) 60px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 59px,
+      rgba(0,180,255,0.05) 60px
+    );
+  }
+  .hero-glow {
+    position: absolute;
+    width: 600px; height: 600px;
+    background: radial-gradient(circle, rgba(0,180,255,0.18) 0%, transparent 70%);
+    top: -150px; right: -100px;
+    pointer-events: none;
+  }
+  .hero-inner {
+    max-width: 1140px; margin: 0 auto; padding: 80px 20px 90px;
+    display: grid; grid-template-columns: 1fr 360px;
+    gap: 60px; align-items: center; position: relative; z-index: 1;
+  }
+  .hero-eyebrow {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 14px; font-weight: 700; letter-spacing: 3px;
+    text-transform: uppercase; color: var(--electric);
+    margin-bottom: 12px;
+    display: flex; align-items: center; gap: 10px;
+  }
+  .hero-eyebrow::before {
+    content: ''; display: block;
+    width: 32px; height: 2px; background: var(--electric);
+  }
+  .hero h1 {
+    font-size: clamp(34px, 5.5vw, 72px);
+    line-height: 1.0; margin-bottom: 20px;
+    font-weight: 900; color: var(--white);
+  }
+  .hero h1 em { color: var(--electric); font-style: normal; }
+  .hero h1 .ev-highlight {
+    color: var(--ev-green);
+    display: inline-block;
+    position: relative;
+  }
+  .hero-sub { font-size: 18px; color: #8ab0d8; margin-bottom: 32px; max-width: 520px; line-height: 1.7; }
+  .hero-badges { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 32px; }
+  .hbadge {
+    border: 1px solid rgba(0,180,255,0.35);
+    border-radius: 3px; padding: 6px 14px;
+    font-size: 13px; font-weight: 700; color: #a8d4f0;
+    letter-spacing: 0.3px;
+    background: rgba(0,100,200,0.15);
+  }
+  .hero-btns { display: flex; gap: 14px; flex-wrap: wrap; }
+  .btn {
+    padding: 14px 28px; border-radius: 4px;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 18px; font-weight: 800;
+    text-transform: uppercase; letter-spacing: 0.5px;
+    cursor: pointer; border: none; transition: 0.2s;
+    display: inline-block; text-align: center;
+  }
+  .btn-electric { background: var(--electric); color: var(--navy); }
+  .btn-electric:hover { background: var(--electric2); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,180,255,0.4); }
+  .btn-ev { background: var(--ev-green); color: var(--black); }
+  .btn-ev:hover { background: #00e0ab; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,200,150,0.4); }
+  .btn-ghost { background: transparent; color: var(--white); border: 2px solid rgba(255,255,255,0.3); }
+  .btn-ghost:hover { background: rgba(255,255,255,0.08); }
+
+  /* hero card */
+  .hero-card {
+    background: rgba(13,27,53,0.85);
+    border: 1px solid rgba(0,180,255,0.25);
+    border-radius: 8px;
+    padding: 30px 26px;
+    box-shadow: 0 0 60px rgba(0,180,255,0.12);
+    backdrop-filter: blur(10px);
+  }
+  .hero-card h3 {
+    color: var(--white); font-size: 22px; margin-bottom: 6px;
+  }
+  .hero-card .sub { font-size: 13px; color: #6b90b8; margin-bottom: 20px; }
+  .hero-card label { display: block; font-size: 12px; font-weight: 700; color: #5a80a8; margin-bottom: 5px; margin-top: 14px; text-transform: uppercase; letter-spacing: 0.5px; }
+  .hero-card input, .hero-card select {
+    width: 100%; padding: 11px 13px;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(0,180,255,0.2);
+    border-radius: 4px;
+    color: var(--white); font-size: 15px;
+    font-family: 'Lato', sans-serif;
+  }
+  .hero-card input::placeholder { color: #4a6a8a; }
+  .hero-card select option { background: var(--navy); color: var(--white); }
+  .hero-card input:focus, .hero-card select:focus {
+    outline: none; border-color: var(--electric);
+    box-shadow: 0 0 0 3px rgba(0,180,255,0.15);
+  }
+  .hero-card .btn { width: 100%; margin-top: 20px; font-size: 16px; padding: 13px; }
+  .hero-card .disclaimer { font-size: 12px; color: #4a6a8a; text-align: center; margin-top: 10px; }
+
+  /* ── TRUST BAR ── */
+  .trust-bar {
+    background: var(--slate);
+    border-bottom: 1px solid #1e3560;
+    padding: 16px 20px;
+  }
+  .trust-inner {
+    max-width: 1140px; margin: 0 auto;
+    display: flex; justify-content: space-around; align-items: center;
+    flex-wrap: wrap; gap: 14px;
+  }
+  .trust-item { display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 700; color: #a8c4e0; text-transform: uppercase; letter-spacing: 0.5px; }
+  .trust-item svg { width: 22px; height: 22px; fill: var(--electric); flex-shrink: 0; }
+
+  /* ── EV FEATURE SECTION ── */
+  .ev-section {
+    background: linear-gradient(135deg, var(--black) 0%, #061428 60%, #0a1f3a 100%);
+    color: var(--white);
+    padding: 80px 20px;
+    position: relative; overflow: hidden;
+  }
+  .ev-section::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cpath d='M66 6L33 66h24L42 114l51-66H69L87 6z' fill='%2300c896' fill-opacity='0.04'/%3E%3C/svg%3E");
+  }
+  .ev-glow {
+    position: absolute;
+    width: 500px; height: 500px;
+    background: radial-gradient(circle, rgba(0,200,150,0.12) 0%, transparent 70%);
+    bottom: -200px; left: -100px;
+    pointer-events: none;
+  }
+  .ev-inner { max-width: 1140px; margin: 0 auto; position: relative; z-index: 1; }
+  .ev-label {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(0,200,150,0.12);
+    border: 1px solid rgba(0,200,150,0.35);
+    border-radius: 20px;
+    padding: 5px 16px;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 13px; font-weight: 700; letter-spacing: 2px;
+    color: var(--ev-green); text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+  .ev-label span { width: 8px; height: 8px; background: var(--ev-green); border-radius: 50%; animation: pulse 1.5s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.5;transform:scale(1.4)} }
+  .ev-inner h2 { font-size: clamp(32px, 5vw, 58px); color: var(--white); margin-bottom: 16px; line-height: 1.05; }
+  .ev-inner h2 span { color: var(--ev-green); }
+  .ev-inner > p { font-size: 18px; color: #6a9abf; max-width: 600px; margin-bottom: 50px; }
+  .ev-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+  .ev-card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(0,200,150,0.2);
+    border-radius: 8px; padding: 28px 24px;
+    transition: border-color 0.25s, box-shadow 0.25s;
+  }
+  .ev-card:hover { border-color: rgba(0,200,150,0.5); box-shadow: 0 0 30px rgba(0,200,150,0.1); }
+  .ev-card-icon {
+    width: 52px; height: 52px;
+    background: rgba(0,200,150,0.12);
+    border: 1px solid rgba(0,200,150,0.3);
+    border-radius: 6px;
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 16px;
+  }
+  .ev-card-icon svg { width: 28px; height: 28px; fill: var(--ev-green); }
+  .ev-card h3 { font-size: 20px; color: var(--white); margin-bottom: 10px; }
+  .ev-card p { font-size: 14px; color: #6a9abf; line-height: 1.7; }
+  .ev-brands {
+    margin-top: 50px; padding-top: 30px;
+    border-top: 1px solid rgba(255,255,255,0.08);
+  }
+  .ev-brands p { font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #4a7a9a; margin-bottom: 16px; }
+  .ev-brand-tags { display: flex; flex-wrap: wrap; gap: 10px; }
+  .ev-brand-tag {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 4px; padding: 6px 16px;
+    font-size: 14px; font-weight: 700; color: #8ab0d8;
+  }
+
+  /* ── SECTIONS ── */
+  section { padding: 70px 20px; }
+  .section-inner { max-width: 1140px; margin: 0 auto; }
+  .section-title { text-align: center; margin-bottom: 48px; }
+  .section-title .eyebrow {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 13px; font-weight: 700; letter-spacing: 3px;
+    text-transform: uppercase; color: var(--electric);
+    margin-bottom: 10px; display: block;
+  }
+  .section-title h2 { font-size: clamp(26px, 4vw, 44px); color: var(--navy); margin-bottom: 12px; }
+  .section-title p { font-size: 17px; color: var(--text-light); max-width: 580px; margin: 0 auto; }
+  .divider { width: 48px; height: 4px; background: var(--electric); margin: 14px auto 0; border-radius: 2px; }
+
+  /* ── SERVICES ── */
+  .services { background: var(--white); }
+  .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+  .service-card {
+    background: var(--light);
+    border: 1px solid var(--border);
+    border-radius: 8px; padding: 28px 20px;
+    text-align: center;
+    transition: box-shadow 0.2s, transform 0.2s, border-color 0.2s;
+    position: relative; overflow: hidden;
+  }
+  .service-card::after {
+    content: '';
+    position: absolute; bottom: 0; left: 0; right: 0;
+    height: 3px; background: var(--electric);
+    transform: scaleX(0); transition: transform 0.25s;
+    transform-origin: center;
+  }
+  .service-card:hover { box-shadow: var(--shadow); transform: translateY(-4px); border-color: var(--electric); }
+  .service-card:hover::after { transform: scaleX(1); }
+  .service-card.ev-featured {
+    background: linear-gradient(135deg, #e8f8f3 0%, #f0fbf7 100%);
+    border-color: rgba(0,200,150,0.35);
+  }
+  .service-card.ev-featured::after { background: var(--ev-green); }
+  .service-card.ev-featured:hover { border-color: var(--ev-green); }
+  .ev-chip {
+    background: var(--ev-green); color: var(--black);
+    font-size: 10px; font-weight: 900; letter-spacing: 1px;
+    text-transform: uppercase; padding: 3px 10px; border-radius: 20px;
+    display: inline-block; margin-bottom: 12px;
+  }
+  .service-icon {
+    width: 62px; height: 62px;
+    background: var(--navy); border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    margin: 0 auto 16px;
+  }
+  .service-icon.ev { background: linear-gradient(135deg, #006644, #00c896); }
+  .service-icon svg { width: 30px; height: 30px; fill: var(--white); }
+  .service-card h3 { font-size: 18px; color: var(--navy); margin-bottom: 8px; }
+  .service-card p { font-size: 14px; color: var(--text-light); }
+
+  /* ── ABOUT ── */
+  .about { background: var(--light); }
+  .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+  .about-photo-slot {
+    background: var(--mid);
+    border: 2px dashed var(--border);
+    border-radius: 10px; height: 380px;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px;
+    color: var(--text-light); font-size: 14px;
+  }
+  .about-photo-slot svg { width: 48px; height: 48px; fill: var(--border); }
+  .about-content .eyebrow {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 13px; font-weight: 700; letter-spacing: 3px;
+    text-transform: uppercase; color: var(--electric); margin-bottom: 10px; display: block;
+  }
+  .about-content h2 { font-size: clamp(24px, 3vw, 36px); color: var(--navy); margin-bottom: 16px; }
+  .about-content p { color: var(--text-light); margin-bottom: 14px; font-size: 16px; }
+  .check-list { list-style: none; margin-top: 16px; }
+  .check-list li {
+    padding: 10px 0; display: flex; align-items: flex-start; gap: 10px;
+    font-size: 16px; border-bottom: 1px solid var(--mid);
+  }
+  .check-list li:last-child { border-bottom: none; }
+  .check-list li svg { width: 20px; height: 20px; fill: var(--electric); flex-shrink: 0; margin-top: 2px; }
+
+  /* ── GALLERY ── */
+  .gallery { background: var(--white); }
+  .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .photo-slot {
+    background: var(--light);
+    border: 2px dashed var(--border);
+    border-radius: 8px; aspect-ratio: 4/3;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;
+    color: var(--text-light); font-size: 13px; text-align: center; padding: 10px;
+    cursor: pointer; transition: border-color 0.2s;
+  }
+  .photo-slot:hover { border-color: var(--electric); }
+  .photo-slot svg { width: 36px; height: 36px; fill: #b0cce4; }
+
+  /* ── REVIEWS ── */
+  .reviews { background: var(--slate); }
+  .reviews .section-title h2 { color: var(--white); }
+  .reviews .section-title .eyebrow { color: var(--electric); }
+  .stars { color: var(--yellow); font-size: 18px; letter-spacing: 2px; }
+  .reviews-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+  .review-card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(0,180,255,0.15);
+    border-radius: 8px; padding: 26px;
+    transition: border-color 0.2s;
+  }
+  .review-card:hover { border-color: rgba(0,180,255,0.35); }
+  .review-card .stars { margin-bottom: 12px; display: block; }
+  .review-card p { color: #8ab0cc; font-size: 15px; font-style: italic; line-height: 1.7; margin-bottom: 18px; }
+  .reviewer { display: flex; align-items: center; gap: 12px; }
+  .reviewer-avatar {
+    width: 44px; height: 44px;
+    background: var(--blue);
+    border: 2px solid var(--electric);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 20px; font-weight: 900; color: var(--electric);
+  }
+  .reviewer-info strong { display: block; color: var(--white); font-size: 15px; }
+  .reviewer-info span { font-size: 13px; color: #506880; }
+  .reviews-summary { text-align: center; margin-top: 36px; color: #506880; font-size: 15px; }
+  .reviews-summary strong { color: var(--white); }
+
+  /* ── QUOTE ── */
+  .quote-section { background: var(--light); }
+  .quote-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: start; }
+  .quote-info .eyebrow { font-family:'Barlow Condensed',sans-serif; font-size:13px; font-weight:700; letter-spacing:3px; text-transform:uppercase; color:var(--electric); margin-bottom:10px; display:block; }
+  .quote-info h2 { font-size: clamp(24px, 3vw, 36px); color: var(--navy); margin-bottom: 14px; }
+  .quote-info p { color: var(--text-light); margin-bottom: 22px; font-size: 16px; }
+  .contact-methods { display: flex; flex-direction: column; gap: 14px; }
+  .contact-method {
+    display: flex; align-items: center; gap: 14px;
+    background: var(--white); border: 1px solid var(--border);
+    border-radius: 6px; padding: 15px 18px;
+    transition: border-color 0.2s;
+  }
+  .contact-method:hover { border-color: var(--electric); }
+  .contact-method svg { width: 26px; height: 26px; fill: var(--electric); flex-shrink: 0; }
+  .contact-method strong { display: block; font-size: 14px; font-weight: 700; color: var(--navy); text-transform: uppercase; letter-spacing: 0.5px; }
+  .contact-method a, .contact-method span { color: var(--text-light); font-size: 15px; }
+  .contact-method a { color: var(--blue); font-weight: 700; font-size: 18px; }
+
+  .quote-form {
+    background: var(--white); border: 1px solid var(--border);
+    border-radius: 8px; padding: 32px;
+    box-shadow: var(--shadow);
+  }
+  .quote-form h3 { color: var(--navy); font-size: 24px; margin-bottom: 22px; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .form-group { margin-bottom: 14px; }
+  .form-group label { display: block; font-size: 12px; font-weight: 700; color: var(--text-light); margin-bottom: 5px; text-transform: uppercase; letter-spacing: 0.5px; }
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    width: 100%; padding: 11px 13px;
+    border: 1px solid var(--border); border-radius: 4px;
+    font-size: 15px; font-family: 'Lato', sans-serif;
+    color: var(--text); background: var(--white);
+    transition: border-color 0.2s;
+  }
+  .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+    outline: none; border-color: var(--electric);
+    box-shadow: 0 0 0 3px rgba(0,180,255,0.1);
+  }
+  .form-group textarea { resize: vertical; min-height: 90px; }
+  .form-submit {
+    background: var(--electric); color: var(--navy);
+    border: none; width: 100%; padding: 15px;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 20px; font-weight: 900; letter-spacing: 1px;
+    text-transform: uppercase; border-radius: 4px; cursor: pointer;
+    transition: 0.2s; margin-top: 6px;
+  }
+  .form-submit:hover { background: var(--electric2); transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,180,255,0.35); }
+  .form-note { font-size: 12px; color: var(--text-light); text-align: center; margin-top: 10px; }
+
+  /* ── MAP ── */
+  .map-section { background: var(--white); }
+  .map-wrap { border-radius: 10px; overflow: hidden; border: 2px solid var(--border); box-shadow: var(--shadow); margin-top: 30px; }
+  .map-wrap iframe { width: 100%; height: 420px; border: 0; display: block; }
+  .service-areas { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; justify-content: center; }
+  .area-tag {
+    background: var(--light); border: 1px solid var(--border);
+    border-radius: 20px; padding: 6px 18px; font-size: 14px;
+    font-weight: 700; color: var(--blue);
+    font-family: 'Barlow Condensed', sans-serif; letter-spacing: 0.5px; text-transform: uppercase;
+  }
+
+  /* ── EMERGENCY ── */
+  .emergency {
+    background: linear-gradient(90deg, var(--navy), var(--blue));
+    border-top: 3px solid var(--electric);
+    border-bottom: 3px solid var(--electric);
+    color: var(--white); text-align: center; padding: 28px 20px;
+  }
+  .emergency p { font-family: 'Barlow Condensed', sans-serif; font-size: 22px; font-weight: 800; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 8px; }
+  .emergency a { color: var(--electric); font-size: 28px; font-weight: 900; font-family: 'Barlow Condensed', sans-serif; letter-spacing: 1px; }
+  .emergency span { display: block; font-size: 14px; color: #7aA0c0; margin-top: 8px; }
+
+  /* ── FOOTER ── */
+  footer { background: var(--black); color: #4a6a8a; padding: 56px 20px 24px; }
+  .footer-inner { max-width: 1140px; margin: 0 auto; }
+  .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 40px; margin-bottom: 40px; }
+  .footer-brand strong { font-family:'Barlow Condensed',sans-serif; font-size:22px; color:var(--white); display:block; margin-bottom:10px; text-transform:uppercase; letter-spacing:1px; }
+  .footer-brand p { font-size:14px; line-height:1.75; max-width:300px; }
+  .footer-lic { font-size:13px; color:var(--electric); font-weight:700; margin-top:14px; }
+  .footer-col h4 { font-family:'Barlow Condensed',sans-serif; font-size:16px; color:var(--white); letter-spacing:1px; text-transform:uppercase; margin-bottom:16px; padding-bottom:10px; border-bottom:1px solid #1a3060; }
+  .footer-col ul { list-style:none; }
+  .footer-col ul li { margin-bottom:10px; }
+  .footer-col ul li a { color:#4a6a8a; font-size:14px; transition:color 0.2s; }
+  .footer-col ul li a:hover { color:var(--electric); }
+  .footer-col ul li a.ev-link { color: var(--ev-green); }
+  .footer-bottom { border-top:1px solid #111d30; padding-top:20px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; font-size:13px; }
+
+  /* ── MODAL ── */
+  .modal-overlay { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.65); z-index:999; align-items:center; justify-content:center; }
+  .modal-overlay.active { display:flex; }
+  .modal {
+    background: var(--navy); border: 1px solid rgba(0,180,255,0.3);
+    border-radius: 10px; padding: 44px 36px; text-align: center;
+    max-width: 420px; width: 90%;
+    box-shadow: 0 0 60px rgba(0,180,255,0.2);
+  }
+  .modal-icon { font-size: 56px; margin-bottom: 16px; }
+  .modal h3 { font-size: 28px; color: var(--white); margin-bottom: 10px; }
+  .modal p { color: #6a90b8; margin-bottom: 24px; }
+  .modal button {
+    background: var(--electric); color: var(--navy);
+    border: none; padding: 13px 30px; border-radius: 4px;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 18px; font-weight: 900; text-transform: uppercase;
+    cursor: pointer; letter-spacing: 0.5px;
+  }
+  .modal button:hover { background: var(--electric2); }
+
+  /* ── NAV DRAWER ── */
+  .nav-drawer { display:none; flex-direction:column; background:var(--slate); border-top:1px solid #1a3060; }
+  .nav-drawer.open { display:flex; }
+  .nav-drawer a { padding:13px 24px; font-family:'Barlow Condensed',sans-serif; font-size:18px; font-weight:700; text-transform:uppercase; color:#8ab0d8; border-bottom:1px solid #1a3060; letter-spacing:0.5px; }
+  .nav-drawer a.ev-link { color: var(--ev-green); }
+  .nav-drawer .nav-cta { margin:14px 20px 16px; text-align:center; background:var(--electric); color:var(--navy); border-radius:4px; border-bottom:none; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 920px) {
+    nav { display:none; }
+    .hamburger { display:flex; }
+    .hero-inner { grid-template-columns:1fr; }
+    .hero-card { max-width:440px; }
+    .about-grid { grid-template-columns:1fr; }
+    .ev-grid { grid-template-columns:1fr; }
+    .quote-grid { grid-template-columns:1fr; }
+    .footer-grid { grid-template-columns:1fr 1fr; }
+    .gallery-grid { grid-template-columns:repeat(2,1fr); }
+  }
+  @media (max-width: 600px) {
+    .top-bar .inner { flex-direction:column; text-align:center; }
+    .form-row { grid-template-columns:1fr; }
+    .footer-grid { grid-template-columns:1fr; }
+    .footer-bottom { flex-direction:column; text-align:center; }
+    .hero-btns { flex-direction:column; }
+    .hero-btns .btn { width:100%; }
+    .trust-inner { flex-direction:column; align-items:flex-start; }
+    .gallery-grid { grid-template-columns:1fr 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+  <div class="inner">
+    <span>📍 Serving Pierce County &amp; King County, Washington</span>
+    <span>Mon–Fri 7am–6pm &nbsp;|&nbsp; Sat 8am–4pm &nbsp;|&nbsp; <strong style="color:#a8c4e0;">24/7 Emergencies</strong></span>
+    <span>
+      <span class="top-badge">⚡ EV Charger Installs</span>
+      &nbsp;
+      <a href="tel:2530000000" class="phone-link">253-000-0000</a>
+    </span>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header>
+  <div class="header-inner">
+    <a class="logo" href="#top">
+      <div class="logo-mark">
+        <svg viewBox="0 0 24 24"><path d="M7 2v11h3v9l7-12h-4l4-8z"/></svg>
+      </div>
+      <div class="logo-text">
+        <strong>Cascade Electric</strong>
+        <span>Pierce &amp; King County, WA &nbsp;·&nbsp; Lic# CASCAEX000XX</span>
+      </div>
+    </a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#ev" class="ev-link">⚡ EV Chargers</a>
+      <a href="#about">About</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#service-area">Service Area</a>
+      <a href="#quote" class="nav-cta">Free Quote</a>
+    </nav>
+    <button class="hamburger" onclick="toggleNav()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="nav-drawer" id="navDrawer">
+    <a href="#services" onclick="toggleNav()">Services</a>
+    <a href="#ev" class="ev-link" onclick="toggleNav()">⚡ EV Charger Installs</a>
+    <a href="#about" onclick="toggleNav()">About Us</a>
+    <a href="#gallery" onclick="toggleNav()">Our Work</a>
+    <a href="#reviews" onclick="toggleNav()">Reviews</a>
+    <a href="#service-area" onclick="toggleNav()">Service Area</a>
+    <a href="#quote" class="nav-cta" onclick="toggleNav()">Get a Free Quote</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero bolt-bg" id="top">
+  <div class="hero-glow"></div>
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <div class="hero-eyebrow">Licensed Electricians — Pierce &amp; King County</div>
+      <h1>
+        Power Your<br>
+        Home Right.<br>
+        <em>Done Safe.</em><br>
+        <span class="ev-highlight">Done Right.</span>
+      </h1>
+      <p class="hero-sub">From panel upgrades to EV charger installation — Cascade Electric has been the trusted name in electrical work across Pierce and King County for over 15 years.</p>
+      <div class="hero-badges">
+        <span class="hbadge">✔ Licensed &amp; Bonded</span>
+        <span class="hbadge">✔ Free Estimates</span>
+        <span class="hbadge">✔ 24/7 Emergency</span>
+        <span class="hbadge">✔ EV Charger Specialists</span>
+      </div>
+      <div class="hero-btns">
+        <a href="tel:2530000000" class="btn btn-electric">⚡ Call 253-000-0000</a>
+        <a href="#ev" class="btn btn-ev">EV Charger Install →</a>
+        <a href="#quote" class="btn btn-ghost">Free Quote</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h3>Quick Callback Request</h3>
+      <div class="sub">We'll call you back within 1 hour.</div>
+      <label>Your Name</label>
+      <input type="text" placeholder="John Smith">
+      <label>Phone Number</label>
+      <input type="tel" placeholder="253-000-0000">
+      <label>Service Needed</label>
+      <select>
+        <option value="">– Select Service –</option>
+        <option>⚡ EV Charger Installation</option>
+        <option>Panel Upgrade / Replacement</option>
+        <option>Home Rewiring</option>
+        <option>Outlet / Switch Repair</option>
+        <option>Generator Installation</option>
+        <option>Lighting Installation</option>
+        <option>Emergency Service</option>
+        <option>Other / Not Sure</option>
+      </select>
+      <button class="btn btn-electric" onclick="showModal()">Request Callback</button>
+      <p class="disclaimer">No spam. No pressure. Just honest electrical help.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-inner">
+    <div class="trust-item">
+      <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+      WA State Licensed
+    </div>
+    <div class="trust-item">
+      <svg viewBox="0 0 24 24"><path d="M7 2v11h3v9l7-12h-4l4-8z"/></svg>
+      Same-Day Available
+    </div>
+    <div class="trust-item">
+      <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
+      15+ Years Local
+    </div>
+    <div class="trust-item">
+      <svg viewBox="0 0 24 24"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.85 7h10.29l1.08 3.11H5.77L6.85 7zM19 17H5v-5h14v5z"/></svg>
+      EV Charger Certified
+    </div>
+    <div class="trust-item">
+      <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+      175+ 5-Star Reviews
+    </div>
+  </div>
+</div>
+
+<!-- EV CHARGER SECTION -->
+<section class="ev-section" id="ev">
+  <div class="ev-glow"></div>
+  <div class="ev-inner">
+    <div class="ev-label"><span></span> EV Charger Specialists</div>
+    <h2>Level 2 <span>EV Charger</span><br>Installation Experts</h2>
+    <p>Electric vehicles are the future — and Pierce &amp; King County homeowners are going electric faster than ever. We make the charger installation process simple, fast, and code-compliant.</p>
+    <div class="ev-grid">
+      <div class="ev-card">
+        <div class="ev-card-icon">
+          <svg viewBox="0 0 24 24"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.85 7h10.29l1.08 3.11H5.77L6.85 7zM19 17H5v-5h14v5z"/></svg>
+        </div>
+        <h3>Level 2 Home Charger Install</h3>
+        <p>We install 240V Level 2 EVSE chargers that charge 5–10x faster than a standard outlet. Works with Tesla, Ford, GM, Rivian, and all EVs. Usually done in a single day.</p>
+      </div>
+      <div class="ev-card">
+        <div class="ev-card-icon">
+          <svg viewBox="0 0 24 24"><path d="M7 2v11h3v9l7-12h-4l4-8z"/></svg>
+        </div>
+        <h3>Panel Upgrades for EV Charging</h3>
+        <p>Older homes often need a panel upgrade before adding a 50-amp EV circuit. We handle everything — from 100A to 200A or 400A upgrades — so your home is EV-ready.</p>
+      </div>
+      <div class="ev-card">
+        <div class="ev-card-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+        </div>
+        <h3>Permits &amp; Inspections Handled</h3>
+        <p>All EV charger installs include proper permitting through your city or county. We handle the paperwork so you don't have to, and we're there for the final inspection.</p>
+      </div>
+      <div class="ev-card">
+        <div class="ev-card-icon">
+          <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14l-5-5 1.41-1.41L12 14.17l7.59-7.59L21 8l-9 9z"/></svg>
+        </div>
+        <h3>Utility Rebates &amp; Tax Credits</h3>
+        <p>We'll help you understand available rebates through Puget Sound Energy, Tacoma Public Utilities, and federal tax credits that can offset your install cost significantly.</p>
+      </div>
+    </div>
+    <div class="ev-brands">
+      <p>Compatible with all major EV brands</p>
+      <div class="ev-brand-tags">
+        <span class="ev-brand-tag">Tesla</span>
+        <span class="ev-brand-tag">Ford F-150 Lightning</span>
+        <span class="ev-brand-tag">Chevrolet Bolt / Silverado EV</span>
+        <span class="ev-brand-tag">Rivian</span>
+        <span class="ev-brand-tag">BMW i-Series</span>
+        <span class="ev-brand-tag">Hyundai IONIQ</span>
+        <span class="ev-brand-tag">Toyota bZ4X</span>
+        <span class="ev-brand-tag">All SAE J1772 Vehicles</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="section-inner">
+    <div class="section-title">
+      <span class="eyebrow">What We Do</span>
+      <h2>Electrical Services</h2>
+      <div class="divider"></div>
+      <p>Residential and light commercial electrical work across Pierce and King County — done safely, done right.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card ev-featured">
+        <div class="ev-chip">⚡ Most Requested</div>
+        <div class="service-icon ev">
+          <svg viewBox="0 0 24 24"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99z"/></svg>
+        </div>
+        <h3>EV Charger Installation</h3>
+        <p>Level 2 home EV charger installs. Permitted, inspected, and done right the first time.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M7 2v11h3v9l7-12h-4l4-8z"/></svg>
+        </div>
+        <h3>Panel Upgrades</h3>
+        <p>100A to 200A or 400A service upgrades. Essential for older homes and EV-ready households.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg>
+        </div>
+        <h3>Home Rewiring</h3>
+        <p>Outdated knob-and-tube or aluminum wiring replaced safely. Full or partial rewiring available.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M9 21c0 .55.45 1 1 1h4c.55 0 1-.45 1-1v-1H9v1zm3-19C8.14 2 5 5.14 5 9c0 2.38 1.19 4.47 3 5.74V17c0 .55.45 1 1 1h6c.55 0 1-.45 1-1v-2.26c1.81-1.27 3-3.36 3-5.74 0-3.86-3.14-7-7-7z"/></svg>
+        </div>
+        <h3>Lighting Installation</h3>
+        <p>Recessed lights, ceiling fans, outdoor/security lighting, and LED retrofit upgrades.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M20.57 14.86L22 13.43 20.57 12 17 15.57 8.43 7 12 3.43 10.57 2 9.14 3.43 7.71 2 5.57 4.14 4.14 2.71 2.71 4.14l1.43 1.43L2 7.71l1.43 1.43L2 10.57 3.43 12 7 8.43 15.57 17 12 20.57 13.43 22l1.43-1.43L16.29 22l2.14-2.14 1.43 1.43 1.43-1.43-1.43-1.43L22 16.29z"/></svg>
+        </div>
+        <h3>Outlets &amp; Switches</h3>
+        <p>GFCI/AFCI outlets, USB outlets, three-way switches, and dedicated circuits for appliances.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v11c0 1.1.9 2 2 2h7l-2 3v1h8v-1l-2-3h2c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 13H5V5h14v11z"/></svg>
+        </div>
+        <h3>Whole-Home Generator</h3>
+        <p>Standby generator installation and transfer switch wiring. Stay powered through outages.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+        </div>
+        <h3>Smoke &amp; CO Detectors</h3>
+        <p>Hardwired detector installation and replacement to meet current WA code requirements.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg>
+        </div>
+        <h3>24/7 Emergency Service</h3>
+        <p>Electrical emergencies don't wait. Neither do we — available around the clock for urgent issues.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div class="about-photo-slot">
+        <svg viewBox="0 0 24 24"><path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/></svg>
+        <span>Add your team or van photo here</span>
+      </div>
+      <div class="about-content">
+        <span class="eyebrow">About Cascade Electric</span>
+        <h2>Family-Owned Since 2009.<br>Still Wiring It Right.</h2>
+        <p>We started Cascade Electric in Tacoma in 2009 with one truck and a commitment to doing the job right the first time. Today we serve homeowners and small businesses from Federal Way to Bellevue — still with the same values.</p>
+        <p>Every job gets a licensed electrician — not a subcontractor. We explain what needs to be done in plain English, give you a fair written quote, and clean up when we're finished.</p>
+        <ul class="check-list">
+          <li><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Washington State Electrical Contractor License (Lic# CASCAEX000XX)</li>
+          <li><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> EVITP-Certified EV Charger Installation Technicians</li>
+          <li><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Fully Bonded &amp; $2M Liability Insured</li>
+          <li><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> All Work Permitted &amp; Code-Compliant</li>
+          <li><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> 2-Year Workmanship Warranty on All Jobs</li>
+          <li><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Approved PSE &amp; TPU Rebate Contractor</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="section-inner">
+    <div class="section-title">
+      <span class="eyebrow">Our Work</span>
+      <h2>Recent Projects</h2>
+      <div class="divider"></div>
+      <p>Real jobs from real customers across Pierce and King County.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="photo-slot">
+        <svg viewBox="0 0 24 24"><path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/></svg>
+        <span>EV Charger Install – Tacoma Garage</span>
+      </div>
+      <div class="photo-slot">
+        <svg viewBox="0 0 24 24"><path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/></svg>
+        <span>200A Panel Upgrade – Bellevue</span>
+      </div>
+      <div class="photo-slot">
+        <svg viewBox="0 0 24 24"><path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/></svg>
+        <span>Whole-Home Rewire – Puyallup</span>
+      </div>
+      <div class="photo-slot">
+        <svg viewBox="0 0 24 24"><path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/></svg>
+        <span>EV Charger – Renton Driveway</span>
+      </div>
+      <div class="photo-slot">
+        <svg viewBox="0 0 24 24"><path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/></svg>
+        <span>Recessed Lighting – Kent</span>
+      </div>
+      <div class="photo-slot">
+        <svg viewBox="0 0 24 24"><path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/></svg>
+        <span>Generator Install – Federal Way</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="section-inner">
+    <div class="section-title">
+      <span class="eyebrow">Customer Reviews</span>
+      <h2>What Our Customers Say</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <span class="stars">★★★★★</span>
+        <p>"Had them install a Level 2 EV charger for our Tesla. The whole process took less than 4 hours. They pulled the permit, handled everything, and even helped us apply for the PSE rebate. Zero issues."</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">E</div>
+          <div class="reviewer-info">
+            <strong>Example Customer</strong>
+            <span>Renton, WA &nbsp;·&nbsp; Google Review</span>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <span class="stars">★★★★★</span>
+        <p>"Our 1960s home needed a full panel upgrade before we could add circuits. Cascade did the 200A upgrade and EV charger in one visit. Neat work, on time, and fair pricing. Highly recommended."</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">E</div>
+          <div class="reviewer-info">
+            <strong>Example Customer</strong>
+            <span>Tacoma, WA &nbsp;·&nbsp; Google Review</span>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <span class="stars">★★★★★</span>
+        <p>"Called at 9pm about a tripped breaker that wouldn't reset. They had a tech out within 90 minutes. Found a failing breaker, replaced it on the spot. Lifesavers — literally."</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">E</div>
+          <div class="reviewer-info">
+            <strong>Example Customer</strong>
+            <span>Puyallup, WA &nbsp;·&nbsp; Yelp Review</span>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <span class="stars">★★★★★</span>
+        <p>"Three quotes for a partial rewire — Cascade was in the middle on price but by far the most thorough in explaining what they'd do and why. Clean work and they patched the drywall access holes too."</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">E</div>
+          <div class="reviewer-info">
+            <strong>Example Customer</strong>
+            <span>Bellevue, WA &nbsp;·&nbsp; Google Review</span>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <span class="stars">★★★★★</span>
+        <p>"Fast, professional, and reasonably priced. Installed recessed lighting in our living room and a new ceiling fan in the bedroom. Done in half a day. Will use again for our EV charger next month."</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">E</div>
+          <div class="reviewer-info">
+            <strong>Example Customer</strong>
+            <span>Auburn, WA &nbsp;·&nbsp; Google Review</span>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <span class="stars">★★★★★</span>
+        <p>"Great company. Licensed, showed up on time, gave me a written quote before starting anything. No surprises on the bill. This is exactly how a local contractor should operate."</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">E</div>
+          <div class="reviewer-info">
+            <strong>Example Customer</strong>
+            <span>Federal Way, WA &nbsp;·&nbsp; Google Review</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="reviews-summary">
+      <strong>4.9 / 5.0</strong> average — based on <strong>175+ verified reviews</strong> on Google, Yelp &amp; Facebook
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section class="quote-section" id="quote">
+  <div class="section-inner">
+    <div class="section-title">
+      <span class="eyebrow">Free Estimate</span>
+      <h2>Get Your Free Quote</h2>
+      <div class="divider"></div>
+      <p>No obligation. No pressure. Just an honest electrical estimate from a licensed local team.</p>
+    </div>
+    <div class="quote-grid">
+      <div class="quote-info">
+        <span class="eyebrow">Get in Touch</span>
+        <h2>Prefer to Talk to a Real Person?</h2>
+        <p>Call us directly — we answer during business hours and have someone on call for emergencies 24/7. No voicemail mazes, no callbacks from a call center.</p>
+        <div class="contact-methods">
+          <div class="contact-method">
+            <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            <div>
+              <strong>Call or Text</strong>
+              <a href="tel:2530000000">253-000-0000</a>
+              <span>Mon–Fri 7am–6pm, Sat 8am–4pm</span>
+            </div>
+          </div>
+          <div class="contact-method">
+            <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            <div>
+              <strong>Email</strong>
+              <span>info@cascadeelectricwa.com</span>
+              <span>Usually reply within 2 hours</span>
+            </div>
+          </div>
+          <div class="contact-method">
+            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            <div>
+              <strong>Location</strong>
+              <span>Tacoma, WA 98401</span>
+              <span>All of Pierce &amp; King County</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="quote-form">
+        <h3>Request a Free Estimate</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label>First Name *</label>
+            <input type="text" id="fname" placeholder="John" required>
+          </div>
+          <div class="form-group">
+            <label>Last Name *</label>
+            <input type="text" id="lname" placeholder="Smith" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Phone *</label>
+            <input type="tel" id="phone" placeholder="253-000-0000" required>
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" id="email" placeholder="john@email.com">
+          </div>
+        </div>
+        <div class="form-group">
+          <label>City / Zip *</label>
+          <input type="text" id="city" placeholder="Tacoma, 98401">
+        </div>
+        <div class="form-group">
+          <label>Service Needed *</label>
+          <select id="service" required>
+            <option value="">– Select a Service –</option>
+            <option>⚡ EV Charger Installation</option>
+            <option>Panel Upgrade / Replacement</option>
+            <option>Home Rewiring</option>
+            <option>Outlet / Switch Repair or Install</option>
+            <option>Lighting Installation</option>
+            <option>Generator Installation</option>
+            <option>Smoke / CO Detector Install</option>
+            <option>Emergency Electrical</option>
+            <option>Commercial Electrical</option>
+            <option>Other / Not Sure</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Tell Us More (Optional)</label>
+          <textarea id="message" placeholder="Describe the work or issue. Any detail helps — panel age, EV make/model, etc."></textarea>
+        </div>
+        <button class="form-submit" onclick="submitForm()">Send My Free Quote Request ⚡</button>
+        <p class="form-note">🔒 Your info stays private — never shared or sold.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAP -->
+<section class="map-section" id="service-area">
+  <div class="section-inner">
+    <div class="section-title">
+      <span class="eyebrow">Where We Work</span>
+      <h2>Our Service Area</h2>
+      <div class="divider"></div>
+      <p>We serve all of Pierce County and King County — from downtown Tacoma to the Eastside suburbs and everywhere between.</p>
+    </div>
+    <div class="map-wrap">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d347680.87!2d-122.45!3d47.35!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x54904010a1ad3b59%3A0x85edea26b02e18ad!2sTacoma%2C%20WA!5e0!3m2!1sen!2sus!4v1"
+        allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        title="Cascade Electric Service Area – Pierce and King County WA">
+      </iframe>
+    </div>
+    <div class="service-areas">
+      <span class="area-tag">Tacoma</span>
+      <span class="area-tag">Puyallup</span>
+      <span class="area-tag">Federal Way</span>
+      <span class="area-tag">Auburn</span>
+      <span class="area-tag">Kent</span>
+      <span class="area-tag">Renton</span>
+      <span class="area-tag">Bellevue</span>
+      <span class="area-tag">Kirkland</span>
+      <span class="area-tag">Redmond</span>
+      <span class="area-tag">Lakewood</span>
+      <span class="area-tag">Bonney Lake</span>
+      <span class="area-tag">Sumner</span>
+      <span class="area-tag">Covington</span>
+      <span class="area-tag">Maple Valley</span>
+      <span class="area-tag">Issaquah</span>
+      <span class="area-tag">Enumclaw</span>
+    </div>
+  </div>
+</section>
+
+<!-- EMERGENCY BANNER -->
+<div class="emergency">
+  <p>⚡ Electrical Emergency? Don't Wait — We Have Techs on Call Right Now.</p>
+  <a href="tel:2530000000">253-000-0000</a>
+  <span>Available 24 hours a day, 7 days a week — Pierce &amp; King County</span>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <strong>Cascade Electric</strong>
+        <p>Family-owned electrical contractor serving Pierce and King County, Washington since 2009. Licensed, bonded, and committed to safe, code-compliant work at a fair price.</p>
+        <div class="footer-lic">WA Electrical Contractor Lic# CASCAEX000XX &nbsp;·&nbsp; Bonded &amp; Insured</div>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#ev" class="ev-link">⚡ EV Charger Installation</a></li>
+          <li><a href="#services">Panel Upgrades</a></li>
+          <li><a href="#services">Home Rewiring</a></li>
+          <li><a href="#services">Lighting Installation</a></li>
+          <li><a href="#services">Generator Install</a></li>
+          <li><a href="#services">24/7 Emergency</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:2530000000">📞 253-000-0000</a></li>
+          <li><a href="mailto:info@cascadeelectricwa.com">✉ info@cascadeelectricwa.com</a></li>
+          <li><a href="#service-area">📍 Tacoma, WA 98401</a></li>
+          <li><a href="#quote">Free Estimate</a></li>
+          <li><a href="#reviews">Customer Reviews</a></li>
+        </ul>
+        <div style="margin-top:16px;font-size:13px;color:#2a4060;">
+          <strong style="color:#4a6a8a;">Hours:</strong><br>
+          Mon–Fri: 7am – 6pm<br>
+          Saturday: 8am – 4pm<br>
+          Emergencies: 24/7
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2024 Cascade Electric LLC. All rights reserved.</span>
+      <span>Serving Pierce County &amp; King County, WA</span>
+    </div>
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal">
+  <div class="modal">
+    <div class="modal-icon">⚡</div>
+    <h3>Request Received!</h3>
+    <p>Thanks! A member of our team will call you back within 1 business hour to discuss your project and schedule a free estimate.</p>
+    <p style="font-size:14px;color:#5a8ab0;margin-bottom:0;">Need faster help? Call us: <a href="tel:2530000000" style="color:var(--electric);font-weight:700;">253-000-0000</a></p>
+    <button onclick="closeModal()" style="margin-top:20px;">Close</button>
+  </div>
+</div>
+
+<script>
+  function toggleNav() {
+    document.getElementById('navDrawer').classList.toggle('open');
+  }
+  function showModal() {
+    document.getElementById('modal').classList.add('active');
+  }
+  function closeModal() {
+    document.getElementById('modal').classList.remove('active');
+  }
+  function submitForm() {
+    const fname = document.getElementById('fname').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+    const service = document.getElementById('service').value;
+    if (!fname || !phone || !service) {
+      alert('Please fill in your name, phone number, and service needed.');
+      return;
+    }
+    showModal();
+  }
+  document.getElementById('modal').addEventListener('click', function(e) {
+    if (e.target === this) closeModal();
+  });
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', function(e) {
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    });
+  });
+</script>
+</body>
+</html>
